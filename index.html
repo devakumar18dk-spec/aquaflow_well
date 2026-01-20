@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Well Monitor</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-database-compat.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>🏞️ Smart Well Monitor</h1>
+            <p>Real-time Village Water Management</p>
+        </header>
+
+        <!-- Main Dashboard -->
+        <main class="dashboard">
+            <!-- Well Visualization -->
+            <div class="card well-card">
+                <h2>📊 Well Status</h2>
+                <div class="well-container">
+                    <div class="well">
+                        <div class="well-wall">
+                            <div class="water-fill" id="waterFill"></div>
+                            <div class="sensor-markers">
+                                <div class="sensor" id="sensor5">S5</div>
+                                <div class="sensor" id="sensor4">S4</div>
+                                <div class="sensor" id="sensor3">S3</div>
+                                <div class="sensor" id="sensor2">S2</div>
+                                <div class="sensor" id="sensor1">S1</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="well-info">
+                        <div class="status-badge" id="statusBadge">LOADING...</div>
+                        <div class="metric">
+                            <span class="label">Water Level:</span>
+                            <span class="value" id="waterLevel">--</span>
+                        </div>
+                        <div class="metric">
+                            <span class="label">Remaining Water:</span>
+                            <span class="value" id="remainingWater">--</span>
+                        </div>
+                        <div class="metric">
+                            <span class="label">Days Remaining:</span>
+                            <span class="value" id="daysRemaining">--</span>
+                        </div>
+                        <div class="metric">
+                            <span class="label">Last Update:</span>
+                            <span class="value" id="lastUpdate">--</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sensor Data -->
+            <div class="card">
+                <h2>🔌 Sensor Status</h2>
+                <div class="sensor-grid" id="sensorGrid">
+                    <!-- Sensors will be added here -->
+                </div>
+            </div>
+
+            <!-- Well Info -->
+            <div class="card">
+                <h2>ℹ️ Well Information</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="label">Well Depth:</span>
+                        <span class="value" id="wellDepth">--</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Well Radius:</span>
+                        <span class="value" id="wellRadius">--</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Total Capacity:</span>
+                        <span class="value" id="totalCapacity">--</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Village:</span>
+                        <span class="value">Demo Village</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alerts -->
+            <div class="card alert-card">
+                <h2>⚠️ Alerts & Predictions</h2>
+                <div class="alert-list" id="alertList">
+                    <div class="alert">Fetching data...</div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>Smart Well Monitor • Real-time Water Management • Made for Rural India</p>
+            <p class="update-info">Updates every 5 minutes</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
