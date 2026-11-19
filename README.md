@@ -26,3 +26,11 @@ The Logic:
       like a well or an tank is vertivcal up to the ground and thus by inserting a multipe PVC pipes with a known and measred distance inside the water well or tank  makes this much
       more calculating since the well or tank is round thus by knwoing the diameter or the radius and then the length of the body this will be turns out to be a complete 
       water level monitoring system 
+
+  TechStack :
+        Html,CSS, web page and the frontend 
+        Javascript contains my API key and the tonken 
+        Arduino IDE for flashing my esp32 code 
+        google firebase : for the realtime database and the api keys from it 
+        openleaflet : for the map to show how much level of water is present in that process
+      
