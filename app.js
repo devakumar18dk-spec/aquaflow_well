@@ -38,7 +38,7 @@ const sensors = {
 function formatNumber(num) {
     return num.toLocaleString('en-IN');
 }
-
+// she is Akshitha 
 // Format time ago
 function timeAgo(timestamp) {
     if (!timestamp) return 'Never';
