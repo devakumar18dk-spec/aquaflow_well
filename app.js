@@ -38,7 +38,7 @@ const sensors = {
 function formatNumber(num) {
     return num.toLocaleString('en-IN');
 }
-// she is Akshitha 
+// she is 
 // Format time ago
 function timeAgo(timestamp) {
     if (!timestamp) return 'Never';
@@ -50,7 +50,7 @@ function timeAgo(timestamp) {
     if (diff < 86400) return `${Math.floor(diff / 3600)} hours ago`;
     return `${Math.floor(diff / 86400)} days ago`;
 }
-
+//Aks
 // Calculate total capacity
 function calculateTotalCapacity(radius, depth) {
     const volume = Math.PI * radius * radius * depth * 1000;
@@ -74,7 +74,7 @@ function updateSensors(sensorData) {
                 Height: ${9 - (index * 2)}m
             </div>
         `;
-        
+        //h
         sensorGrid.appendChild(sensorDiv);
         
         // Update well visualization markers
@@ -99,7 +99,7 @@ function generateAlerts(wellData) {
     
     const percentage = wellData.percentage_full || 0;
     const daysRemaining = wellData.days_remaining || 0;
-    
+    //itha
     // Critical level
     if (percentage < 20) {
         alerts.push({
